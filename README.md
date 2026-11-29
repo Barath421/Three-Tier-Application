@@ -342,7 +342,7 @@ Manage the backend configuration separately.
 
 ## Author
 
-**Mohammed Armaan Bakshi**
+**Barath P**
 
 - GitHub: [@Barath421](https://github.com/Barath421)
 
