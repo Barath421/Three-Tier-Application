@@ -344,7 +344,7 @@ Manage the backend configuration separately.
 
 **Mohammed Armaan Bakshi**
 
-- GitHub: [@Armaan-2005](https://github.com/Armaan-2005)
+- GitHub: [@Barath421](https://github.com/Barath421)
 
 ---
 
